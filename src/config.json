@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "model": "deepseek-v4.1-flash",
+      "label": "DeepSeek-V4.1-Flash",
+      "short": "DS",
+      "cap": 200000000
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "Kimi-K3.1-Pro",
+      "short": "KM",
+      "cap": 4900000
+    }
+  ],
+  "note": "models 里每个：model=会话记录里的 requestModelId；label=显示名；short=折叠条上的缩写（可省）；cap=该模型一个 24 小时窗口的大致上限(tokens，经验值)。可以加多个模型；旧的单模型写法 {model,label,cap} 也还认。cap 要靠 calibrate.py 校准，没有 429 样本的模型只能先填参考值。"
+}
