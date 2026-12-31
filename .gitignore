@@ -1,0 +1,4 @@
+config.json
+widget_pos.json
+__pycache__/
+*.pyc
